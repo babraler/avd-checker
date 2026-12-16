@@ -2,6 +2,8 @@
 
 Persönlicher Rechner für das **Altersvorsorgedepot (AVD)**, das ab dem 1. Januar 2027 in Deutschland startet – im Vergleich zu einem ETF-Sparplan mit demselben eigenen Geld.
 
+**Online nutzen:** https://babraler.github.io/avd-checker/ – kostenlos, ohne Anmeldung, alle Eingaben bleiben im eigenen Browser.
+
 > **Status:** in Entwicklung (Version 0.1). Rechtsstand 15.12.2026. Keine Steuer- oder Anlageberatung.
 
 ## Was der AVD-Checker anders macht
