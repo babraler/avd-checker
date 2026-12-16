@@ -29,5 +29,9 @@
   },
   "engines": {
     "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/babraler/avd-checker.git"
   }
 }

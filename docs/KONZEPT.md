@@ -596,7 +596,7 @@ Beitragssätze und Beitragsbemessungsgrenze kommen aus der Rechtsparameter-Datei
 
 **Repository**
 
-- Empfehlung: ein **eigenes Repository** (z. B. `avd-rechner`) statt eines Unterordners im Zertifikats-Tracker. Das Projekt liegt vorerst im Ordner `avd-checker/` und kann vollständig in ein eigenes Repository umziehen.
+- Empfehlung: ein **eigenes Repository** (z. B. `avd-rechner`) statt eines Unterordners im Zertifikats-Tracker. Umgesetzt am 16.12.2026: eigenes Repository `avd-checker` (zunächst privat).
 - Inhalt: `README` (Zweck, Annahmen, Grenzen), `LICENSE` (AGPL-3.0), `NOTICE` (Herkunft, Änderungen), `CHANGELOG`, Quellenliste der Rechtsparameter, Hinweise für Fehlermeldungen (Issues).
 
 **Pflegekalender**

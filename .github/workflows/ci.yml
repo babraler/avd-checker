@@ -1,5 +1,4 @@
 # Prüft jeden Push und Pull Request: Typen, Tests, Build.
-# Hinweis: Workflows laufen erst, wenn dieser Ordner die Wurzel eines eigenen Repositorys ist.
 name: CI
 on:
   push:

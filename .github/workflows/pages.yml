@@ -1,5 +1,6 @@
 # Veröffentlicht die gebaute Seite auf GitHub Pages (Push auf main).
-# Voraussetzung: Settings → Pages → Source "GitHub Actions".
+# Voraussetzung: Repository öffentlich und Settings → Pages → Source "GitHub Actions".
+# Solange das Repository privat ist, wird der Workflow übersprungen.
 name: Pages
 on:
   push:
@@ -14,6 +15,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   bauen:
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

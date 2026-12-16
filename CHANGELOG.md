@@ -5,6 +5,7 @@ Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen 
 ## [Unveröffentlicht]
 
 ### Neu
+- Eigenes Repository `avd-checker`; der Verlauf aus dem Zertifikats-Tracker wurde übernommen.
 - Konzept (`docs/KONZEPT.md`) mit Rechtsstand 15.12.2026 und den Entscheidungen zu Zielgruppe, Brutto-Eingabe, Kindergeld-Standard und Auszahlungsmodellen.
 - Projektgerüst: Preact, Vite, Vitest, TypeScript, Zod; Lizenz AGPL-3.0.
 - Eingabemodell mit Standardwerten, Migration und Prüfung; Ergebnismodell; zentrale Rechtsparameter (`src/model/recht.ts`).
